@@ -35,15 +35,11 @@
     "web-vitals": "^2.1.4"
   },
   "scripts": {
-    "start": "node node_modules/react-scripts/scripts/start.js",
-    "build": "node node_modules/react-scripts/scripts/build.js",
+    "start": "node init && node node_modules/react-scripts/scripts/start.js",
+    "build": "node init && react-scripts build && echo '/* /index.html 200'| cat >build/_redirects",
     "test": "node node_modules/react-scripts/scripts/test.js",
     "eject": "node node_modules/react-scripts/scripts/eject.js"
   },
- 
-    
-
-  
   "eslintConfig": {
     "extends": [
       "react-app",
